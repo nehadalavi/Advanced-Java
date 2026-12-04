@@ -9,7 +9,7 @@ public class CalableStatement1 {
 	 static String driver = "oracle.jdbc.OracleDriver";
 	    static String url = "jdbc:oracle:thin:@localhost:1521:free";
 	    static String uname = "neha";
-	    static String pwd = "1330";
+	    static String pwd = "1234";
 	    Scanner sc =new Scanner (System.in);
 	    void meth1() {
 	    	System.out.println("Implementing callable");
